@@ -1,0 +1,82 @@
+{
+  "name": "telegram-mock-init-data",
+  "version": "0.1.0",
+  "description": "Mock Telegram Mini App environment with cryptographically valid init data signatures for development and testing",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "pnpm run typecheck && pnpm run test && pnpm run build"
+  },
+  "keywords": [
+    "telegram",
+    "telegram-mini-apps",
+    "telegram-bot",
+    "tma",
+    "tma.js",
+    "mock",
+    "testing",
+    "development",
+    "init-data",
+    "hmac",
+    "signature",
+    "web-crypto",
+    "vitest",
+    "test-utils"
+  ],
+  "author": "tinkerbells",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tinkerbells/telegram-mock-init-data.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tinkerbells/telegram-mock-init-data/issues"
+  },
+  "homepage": "https://github.com/tinkerbells/telegram-mock-init-data#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@tma.js/sdk": "^3.0.0",
+    "@tma.js/types": "^1.0.0"
+  },
+  "devDependencies": {
+    "@tma.js/init-data-node": "^2.0.4",
+    "@tma.js/sdk": "^3.1.2",
+    "@tma.js/types": "^1.0.2",
+    "@vitest/coverage-v8": "^4.0.15",
+    "fp-ts": "^2.16.11",
+    "jsdom": "^27.3.0",
+    "tsdown": "^0.3.0",
+    "typescript": "~5.9.3",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "@tma.js/bridge": "^2.2.0",
+    "@tma.js/toolkit": "^1.0.2",
+    "@tma.js/transformers": "^1.1.1"
+  }
+}

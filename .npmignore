@@ -1,0 +1,22 @@
+# Source files
+src/
+__tests__/
+
+# Config files
+tsconfig.json
+tsdown.config.ts
+vitest.config.ts
+
+# Development files
+.gitignore
+.DS_Store
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Node
+node_modules/
+
+# Git
+.git/
